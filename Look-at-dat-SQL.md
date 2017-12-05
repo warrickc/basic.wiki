@@ -1,4 +1,4 @@
-> > Get ingredients and quantities
+> Get ingredients and quantities
 
 > SELECT `ingredients`.`ingredientname`, `ingredientslist`.`quantity`
 > FROM `ingredients`, `ingredientslist`
