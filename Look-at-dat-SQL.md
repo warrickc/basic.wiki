@@ -1,4 +1,4 @@
-`Get ingredients and quantities
+> Get ingredients and quantities
 
 SELECT `ingredients`.`ingredientname`, `ingredientslist`.`quantity`
 FROM `ingredients`, `ingredientslist`
@@ -19,4 +19,4 @@ SELECT `drinkname`, AVG(`rating`)
 FROM `drinks`, `drinkratings`
 WHERE `drinks`.`drinkid` = `drinkratings`.`drinkid`
 GROUP BY `drinkratings`.`drinkid`
-ORDER BY AVG(`rating`) DESC LIMIT 3`
+ORDER BY AVG(`rating`) DESC LIMIT 3
